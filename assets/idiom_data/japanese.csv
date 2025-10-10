@@ -1,5 +1,6 @@
 Japanese,Hiragana,Romaji,English,Frequency
 何,なに,nani,what,101249
+あ,あ,a,ah,79888
 あなた,あなた,anata,you,61249
 言,いう,iu,to say,53108
 行,いく,iku,to go,44960
@@ -43,8 +44,8 @@ Japanese,Hiragana,Romaji,English,Frequency
 後,あと,ato,after; later,10734
 出来,でき,deki,can; be able to,10723
 他,ほか,hoka,other; another,10387
-入,はいる,hairu,to enter,10295
-電話,でんわ,denwa,telephone,9890
+電話,でんわ,denwa,telephone,10295
+入,はいる,hairu,to enter,9890
 目,め,me,eye,9782
 様,さま,sama,Mr./Ms. (honorific),9020
 分,ふん,fun,minute,8918
@@ -194,7 +195,7 @@ Japanese,Hiragana,Romaji,English,Frequency
 治療,ちりょう,chirō,treatment; therapy,1452
 予定,よてい,yotei,plan; schedule,1450
 点,てん,ten,point; dot,1448
-許可,きょか,kyoka,permission,1443
+許可,きょか,kyoka,permission,1443
 勇気,ゆうき,yūki,courage,1441
 最悪,さいあく,saiaku,worst; awful,1440
 本気,ほんき,honki,seriousness; earnestness,1439
@@ -298,3 +299,243 @@ Japanese,Hiragana,Romaji,English,Frequency
 常,つね,tsune,always; usual,1102
 感情,かんじょう,kanjō,emotion; feelings,1095
 夕食,ゆうしょく,yūshoku,dinner; evening meal,1094
+達也,たつや,tatsuya,Tatsuya (male name),1089
+手紙,てがみ,tegami,letter,1087
+混乱,こんらん,konran,confusion,1082
+支配,しはい,shihai,control,1081
+影響,えいきょう,eikyou,influence,1079
+受け入れ,うけいれ,ukeire,acceptance,1078
+知れ,しれ,shire,unknown,1077
+行方,ゆくえ,yukue,whereabouts,1077
+少女,しょうじょ,shoujo,girl,1073
+位,くらい,kurai,rank (position),1072
+半分,はんぶん,hanbun,half,1072
+誕生,たんじょう,tanjou,birth,1071
+超,ちょう,chou,super-/ultra,1071
+施設,しせつ,shisetsu,facility,1070
+殺せ,ころせ,korose,Kill!,1068
+向け,むけ,muke,aimed at,1067
+機会,きかい,kikai,opportunity,1066
+人類,じんるい,jinrui,humanity,1066
+正確,せいかく,seikaku,accurate,1053
+活動,かつどう,katsudou,activity,1049
+料理,りょうり,ryouri,cooking,1045
+要求,ようきゅう,youkyuu,demand,1044
+再,さい,sai,again,1040
+指示,しじ,shiji,instructions,1040
+部隊,ぶたい,butai,unit (troop),1038
+何者,なにもの,nanimono,who (person),1037
+音楽,おんがく,ongaku,music,1036
+上げ,あげ,age,raise (something),1035
+管理,かんり,kanri,management,1034
+映像,えいぞう,eizou,video/image,1032
+開始,かいし,kaishi,start,1031
+議員,ぎいん,giin,assembly member,1030
+反対,はんたい,hantai,opposition,1026
+勝手,かって,katte,selfish,1024
+器,うつわ,utsuwa,capacity (vessel),1024
+反応,はんのう,hannou,reaction,1020
+可愛,かわい,kawai,cute,1019
+権利,けんり,kenri,rights,1018
+女王,じょおう,joou,queen,1018
+師,し,shi,master,1011
+大好き,だいすき,daisuki,love (adore),1009
+面倒,めんどう,mendou,troublesome,1008
+出発,しゅっぱつ,shuppatsu,departure,1005
+引,ひき,hiki,pull,1002
+保安,ほあん,hoan,security,999
+上が,あが,aga,go up,992
+決ま,きま,kima,decide (be decided),990
+楽しみ,たのしみ,tanoshimi,pleasure,988
+行き,いき,iki,going,985
+将軍,しょうぐん,shougun,general (military),985
+担当,たんとう,tantou,in charge,984
+事態,じたい,jitai,situation,983
+一杯,いっぱい,ippai,a lot; full,974
+近,ちか,chika,near,974
+発,はつ,hatsu,departure,974
+取り戻,とりもど,torimodo,take back,972
+偉大,いだい,idai,great,971
+結局,けっきょく,kekkyoku,after all,965
+ロシア,ろしあ,roshia,Russia,965
+司令,しれい,shirei,commander,963
+平和,へいわ,heiwa,peace,963
+解放,かいほう,kaihou,liberation,962
+直,すぐ,sugu,directly,962
+事務,じむ,jimu,office work,961
+瞬間,しゅんかん,shunkan,moment,959
+教授,きょうじゅ,kyouju,professor,956
+示,しめ,shime,show (indicate),954
+教会,きょうかい,kyoukai,church,954
+優し,やさし,yasashi,kind,954
+位置,いち,ichi,position,952
+以来,いらい,irai,since,946
+突然,とつぜん,totsuzen,suddenly,945
+付き合,つきあ,tsukia,accompany,943
+集中,しゅうちゅう,shuuchuu,concentration,943
+通信,つうしん,tsuushin,communications,943
+あっち,あっち,acchi,(over there),939
+契約,けいやく,keiyaku,contract,937
+異常,いじょう,ijou,abnormal,931
+殺し,ころし,koroshi,killing,931
+部分,ぶぶん,bubun,part,931
+様子,ようす,yousu,appearance,923
+沢山,たくさん,takusan,a lot,922
+住所,じゅうしょ,juusho,address,921
+参加,さんか,sanka,participation,921
+旅,たび,tabi,journey,920
+社,しゃ,sha,company,916
+重,おも,omo,heavy,915
+自然,しぜん,shizen,nature,913
+殺害,さつがい,satsugai,murder,911
+園,えん,en,garden (park),908
+速人,はやと,hayato,Hayato (male name),907
+途中,とちゅう,tochuu,on the way,906
+証言,しょうげん,shougen,testimony,906
+夏美,なつみ,natsumi,Natsumi (female name),898
+取れ,とれ,tore,take (get),896
+前回,ぜんかい,zenkai,last time,896
+手術,しゅじゅつ,shujutsu,surgery,895
+強盗,ごうとう,goutou,robbery,892
+種,たね,tane,species (kind),890
+魔女,まじょ,majo,witch,887
+信号,しんごう,shingou,signal (traffic light),887
+専門,せんもん,senmon,specialty,886
+閣下,かっか,kakka,Your Excellency,883
+会議,かいぎ,kaigi,conference,883
+美月,みづき,mizuki,Mizuki (female name),883
+提供,ていきょう,teikyou,offer (provide),882
+離,はな,hana,leave,881
+荷物,にもつ,nimotsu,luggage,880
+安心,あんしん,anshin,relief (peace of mind),880
+基地,きち,kichi,base,874
+目撃,もくげき,mokugeki,witnessing,873
+動き,うごき,ugoki,movement,871
+指,ゆび,yubi,finger,867
+怪物,かいぶつ,kaibutsu,monster,863
+会話,かいわ,kaiwa,conversation,859
+受け取,うけと,uketo,receive,858
+一致,いっち,icchi,match (agreement),855
+全体,ぜんたい,zentai,whole,854
+徳井,とくい,tokui,Tokui (surname),849
+アンタ,あんた,anta,you (informal),848
+親,おや,oya,parent,846
+天使,てんし,tenshi,angel,843
+勝利,しょうり,shouri,victory,842
+主義,しゅぎ,shugi,ideology,841
+旅行,りょこう,ryokou,trip,837
+死亡,しぼう,shibou,death,836
+夫人,ふじん,fujin,Madam (Mrs.),836
+目標,もくひょう,mokuhyou,goal,835
+個,こ,ko,individual,835
+中国,ちゅうごく,chuugoku,China,834
+生徒,せいと,seito,pupil (student),833
+建物,たてもの,tatemono,building,833
+確信,かくしん,kakushin,conviction (belief),832
+出会,であ,dea,encounter,831
+使用,しよう,shiyou,use,831
+台,だい,dai,platform (counter for machines),830
+社会,しゃかい,shakai,society,829
+周り,まわり,mawari,surroundings,829
+市民,しみん,shimin,citizen,828
+色,いろ,iro,color,821
+停止,ていし,teishi,stop,820
+曲,きょく,kyoku,song (tune),816
+実験,じっけん,jikken,experiment,815
+直接,ちょくせつ,chokusetsu,direct,815
+川,かわ,kawa,river,812
+ありがと,ありがと,arigato,thanks,811
+実行,じっこう,jikkou,execution (of plan),810
+半,はん,han,half-,809
+乗せ,のせ,nose,put on (load),808
+後悔,こうかい,koukai,regret,806
+案内,あんない,annai,guidance,805
+禁止,きんし,kinshi,prohibition,802
+距離,きょり,kyori,distance,791
+次第,しだい,shidai,depending on,791
+感染,かんせん,kansen,infection,787
+制御,せいぎょ,seigyo,control,787
+有名,ゆうめい,yuumei,famous,786
+戦闘,せんとう,sentou,combat,783
+以内,いない,inai,within,779
+書類,しょるい,shorui,documents,779
+偶然,ぐうぜん,guuzen,coincidence,777
+機械,きかい,kikai,machine,777
+最終,さいしゅう,saishuu,final,776
+無視,むし,mushi,ignore,774
+王子,おうじ,ouji,prince,772
+呼吸,こきゅう,kokyuu,breathing,772
+巨人,きょじん,kyojin,giant,771
+軍隊,ぐんたい,guntai,army,770
+支援,しえん,shien,support,769
+大人,おとな,otona,adult,768
+同意,どうい,doui,agreement,768
+恋人,こいびと,koibito,lover (partner),767
+知り合い,しりあい,shiriai,acquaintance,766
+努力,どりょく,doryoku,effort,765
+白,しろ,shiro,white,764
+足り,たり,tari,lacking,762
+進め,すすめ,susume,advance (proceed),761
+惑星,わくせい,wakusei,planet,758
+味方,みかた,mikata,ally,757
+回復,かいふく,kaifuku,recovery,753
+新聞,しんぶん,shinbun,newspaper,753
+話し,はなし,hanashi,talking,748
+アパート,あぱーと,apaato,apartment,745
+組,くみ,kumi,group,744
+アア,ああ,aa,Ahh (exclamation),744
+生き残,いきのこ,ikinoko,survive,741
+一生,いっしょう,isshou,whole life,741
+処理,しょり,shori,processing,740
+兵器,へいき,heiki,weapon,740
+方向,ほうこう,houkou,direction,739
+決定,けってい,kettei,decision,739
+当た,あた,ata,hit,739
+アクセス,あくせす,akusesu,access,737
+満足,まんぞく,manzoku,satisfaction,735
+クレア,くれあ,kurea,Claire (given name),735
+神経,しんけい,shinkei,nerves,734
+症,しょう,shou,syndrome (illness),733
+親友,しんゆう,shin'yuu,close friend,732
+流,ながれ,nagare,flow,729
+分析,ぶんせき,bunseki,analysis,728
+不思議,ふしぎ,fushigi,mystery,726
+限,かぎ,kagi,limit,723
+半田,はんだ,handa,Handa (surname),723
+物語,ものがたり,monogatari,story,723
+ア,あ,a,Ah (exclamation),721
+練習,れんしゅう,renshuu,practice,721
+久し,ひさし,hisashi,long time,720
+他人,たにん,tanin,others (unrelated people),720
+両方,りょうほう,ryouhou,both,720
+南,みなみ,minami,south,720
+成長,せいちょう,seichou,growth,718
+再び,ふたたび,futatabi,again,716
+医,い,i,medical,715
+指揮,しき,shiki,command,715
+最大,さいだい,saidai,maximum,714
+病,やまい,yamai,illness,714
+記事,きじ,kiji,article,712
+時計,とけい,tokei,clock,712
+アラン,あらん,aran,Alan (given name),712
+手段,しゅだん,shudan,means,710
+高校,こうこう,koukou,high school,705
+太陽,たいよう,taiyou,sun,704
+具合,ぐあい,guai,condition,704
+青,あお,ao,blue,703
+向,むか,muka,toward,703
+才能,さいのう,sainou,talent,701
+交換,こうかん,koukan,exchange,700
+所有,しょゆう,shoyuu,possession,699
+最低,さいてい,saitei,worst,696
+救急,きゅうきゅう,kyuukyuu,emergency,696
+魅力,みりょく,miryoku,charm,693
+楽,らく,raku,comfort,693
+応答,おうとう,outou,response,693
+最,さい,sai,most,693
+修理,しゅうり,shuuri,repair,690
+勉強,べんきょう,benkyou,study,689
+提案,ていあん,teian,proposal,689
+資金,しきん,shikin,funds,689
+社長,しゃちょう,shachou,president (of company),688
+ありさ,ありさ,arisa,Arisa (female name),688

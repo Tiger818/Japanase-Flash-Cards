@@ -1,8 +1,10 @@
-from tkinter import Tk, Label
-from tkinter import font
+def unique_in_order(sequence):
+    result = []
 
-root = Tk()
-custom_font = font.Font(family="DejaVu Sans", size=12)
-label = Label(root, text="¡Bienvenido a Flashcards!", font=custom_font)
-label.pack()
-root.mainloop()
+    for letter in sequence:
+        if not result or letter != result[-1]:
+            result.append(letter)
+    print(result)
+    return
+
+unique_in_order("AAaABBBBbbb")
