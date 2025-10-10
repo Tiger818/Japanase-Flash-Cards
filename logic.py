@@ -1,8 +1,6 @@
 import config
 import pandas as pd
 
-idiom_data = pd.read_csv("assets\idiom_data\japanese.csv")
-
 class Configurables:
     def __init__(self):
         pass
@@ -16,7 +14,8 @@ class Configurables:
         self.canvas_bg = canvas_bg
         
 class WordRepository:
-    pass
+    def __init__(self):
+        self.all_words = pd.read_csv("assets\idiom_data\japanese.csv")
 
 class Deck:
     """
@@ -32,28 +31,37 @@ class Deck:
         (To be defined based on implementation details.)
     """
     def __init__(self):
-        
         self.deck = self.get_words()
-        self.deck = self.iter_words(self.deck)
-        pass
+        self.generator = self.iter_words(self.deck)
 
     def get_words(self):
-
-        if config.GAME_MODE == "Random":
-            data = idiom_data.sample(config.WORDS_BY_ROUND)
-        elif config.GAME_MODE == "Upper":
-            data = idiom_data.head(100)
-            data = data.sample(config.WORDS_BY_ROUND)
-        return data
         
-    def iter_words(self, data):
+        word_repo = WordRepository()
+        if config.GAME_MODE == "Random":
+            chosen_words = word_repo.all_words.sample(config.WORDS_BY_ROUND)
+        elif config.GAME_MODE == "Upper":
+            head_words = word_repo.all_words.head(100)
+            chosen_words = head_words.sample(config.WORDS_BY_ROUND)
+        return chosen_words
+        
+    def iter_words(self, deck):
+        """Make a deck a generator object that return row by row with 
+        the methods next()
 
-        for row in data.itertuples(index=False):
+        Args:
+            deck (_type_): _description_
+
+        Yields:
+            tuple: word info, row by row, ()
+        """
+
+        for row in deck.itertuples(index=False):
             yield row
 
-
+    def next_card(self):
+        row = next(self.generator)
+        return Word(row)
         
-    
 
 class LearningProgress:
     """
@@ -88,11 +96,8 @@ class Word:
     its meaning, language, usage examples, and other relevant metadata.
     """
 
-    def __init__(self):
-        self.get_word()
-    
-    def get_word(self):
-        pass
+    def __init__(self,row):
+        (self._, self.kanji, self.english, self.hiragana, self.romaji ) = row
 
 
     pass
@@ -102,8 +107,6 @@ class Card:
 
         self.learned = 0
         self.number = 0
-        data = self.get_words()
-        self.word_iter = self.iter_words(data)
         self.next_card()
         self.side = "front" #or reverse 
         
@@ -136,10 +139,6 @@ class Card:
 
         self.number += 1
         
-        
-
-
-
     def turn_card(self):
         if self.side == "front":
             self.learned += 1
